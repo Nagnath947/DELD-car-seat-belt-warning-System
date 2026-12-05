@@ -21,10 +21,9 @@ The system is designed to provide warnings when the seat belt and ignition condi
 
 ## Project Files
 
-- **Presentation:** 3931.pptx
-- **Video Demonstration:** DELD_PROJECT_under_25MB.mp4
-- **Interactive Simulation:** [Open Simulation](https://nagnath947.github.io/DELD-car-seat-belt-warning-System/seatbelt-mobile.html)
-
+- [Download Project Presentation (PPT)](3931.pptx)
+- [Watch/Download Project Demonstration Video](DELD_PROJECT_under_25MB.mp4)
+- [Open Interactive HTML Simulation](https://nagnath947.github.io/DELD-car-seat-belt-warning-System/seatbelt-mobile.html)
 ## Live Project
 [View Interactive Project Website](https://nagnath947.github.io/DELD-car-seat-belt-warning-System/)
 
